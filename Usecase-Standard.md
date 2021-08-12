@@ -57,7 +57,7 @@ The system deleted the recipe successfully.
 2. `The user not able to delete the used recipe means the recipe has >=1 trial. `
 3. The issue is applicable for both auto or SB unused recipes.
 
-* Add wireframe 
-* Add UI mockup 
-* Review to developer
-* Test after Develop the UI
+#  Add wireframe 
+#  Add UI mockup 
+#  Review to developer
+#  Test after Develop the UI
